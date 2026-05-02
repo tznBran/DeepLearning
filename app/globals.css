@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "katex/dist/katex.min.css";
+
+:root {
+  color-scheme: dark;
+}
+
+html, body {
+  background: radial-gradient(1200px 600px at 10% -10%, rgba(124,92,255,0.18), transparent 60%),
+              radial-gradient(900px 500px at 110% 10%, rgba(34,211,238,0.12), transparent 60%),
+              #0b1020;
+  color: #e8ecff;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+}
+
+.card {
+  @apply bg-panel/80 backdrop-blur border border-white/5 rounded-2xl p-5 shadow-xl;
+}
+
+.btn {
+  @apply inline-flex items-center gap-2 px-3 py-1.5 rounded-lg border border-white/10 bg-panel2/60 hover:bg-panel2 transition text-sm;
+}
+.btn-primary {
+  @apply inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-accent hover:bg-accent/90 text-white text-sm font-medium transition;
+}
+.chip {
+  @apply inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-xs border border-white/10 bg-white/5 text-muted;
+}
+.kbd {
+  @apply font-mono text-[0.72rem] px-1.5 py-0.5 rounded border border-white/10 bg-white/5 text-ink;
+}
+
+.section-anchor {
+  scroll-margin-top: 80px;
+}
+
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+input[type="range"] {
+  accent-color: #7c5cff;
+}
+
+::selection { background: rgba(124,92,255,0.35); }
